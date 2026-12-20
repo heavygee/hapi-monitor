@@ -3,6 +3,19 @@
 All notable changes follow [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.2.1](https://github.com/heavygee/hapi-monitor/compare/v0.2.0...v0.2.1) (2026-12-20)
+
+
+### Bug Fixes
+
+* pin GitHub Actions to Node 24 majors ([#52](https://github.com/heavygee/hapi-monitor/issues/52)) ([c112243](https://github.com/heavygee/hapi-monitor/commit/c1122432bf4a83a0a4b9db224731d4bfd40fbe22))
+* replace broken EndBug label-sync action ([#54](https://github.com/heavygee/hapi-monitor/issues/54)) ([649e9b0](https://github.com/heavygee/hapi-monitor/commit/649e9b02311191f2b4c2348827926650b8ef2e10))
+
+
+### Performance Improvements
+
+* **watch:** adaptive refresh, detail/build caches, --eco for tmux panes ([#44](https://github.com/heavygee/hapi-monitor/issues/44)) ([#45](https://github.com/heavygee/hapi-monitor/issues/45)) ([b90a0f6](https://github.com/heavygee/hapi-monitor/commit/b90a0f6d79a920abb8b21f80de360a76bb47a4fa))
+
 ## [Unreleased]
 
 ### Performance
